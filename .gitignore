@@ -1,1 +1,4 @@
 *.csv
+.venv
+.DS_Store
+*.html
